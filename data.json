@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T12:34:42.944394+08:00",
-  "count": 106,
+  "generated_at": "2026-11-29T11:38:04.159663+08:00",
+  "count": 125,
   "user_profile": {
     "graduation_year": "2027",
     "school": "华中科技大学",
@@ -18,6 +18,19 @@
     "沈阳"
   ],
   "items": [
+    {
+      "title": "天津城市职业学院招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "天津-天津",
+      "publish_date": "2026-11-27",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/2414336.html",
+      "content_summary": "天津辅导员招聘",
+      "match_score": 110,
+      "match_reason": "目标城市：天津；辅导员",
+      "is_target_city": true
+    },
     {
       "title": "天津市事业单位2027年度集中公开招聘工作人员公告（第一批）",
       "category": "other",
@@ -55,6 +68,19 @@
       "content_summary": "来源：北京大学学生就业指导服务中心",
       "match_score": 110,
       "match_reason": "目标城市：天津；选调生",
+      "is_target_city": true
+    },
+    {
+      "title": "天津理工大学招聘辅导员5人",
+      "category": "fudaoyuan",
+      "region": "天津-天津",
+      "publish_date": "2026-02-25",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/2028559.html",
+      "content_summary": "天津辅导员招聘",
+      "match_score": 110,
+      "match_reason": "目标城市：天津；辅导员",
       "is_target_city": true
     },
     {
@@ -318,6 +344,32 @@
       "is_target_city": false
     },
     {
+      "title": "杭州电子科技大学招聘辅导员10人",
+      "category": "fudaoyuan",
+      "region": "浙江-杭州",
+      "publish_date": "2026-11-12",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1344333.html",
+      "content_summary": "杭州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "自然资源部第二海洋研究所招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "浙江-杭州",
+      "publish_date": "2026-11-01",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1329536.html",
+      "content_summary": "杭州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
       "title": "广东某民办高校 2026年诚聘人事处处长",
       "category": "teacher",
       "region": "广东",
@@ -328,6 +380,19 @@
       "content_summary": "一、学校简介学校位于粤港澳大湾区核心城市——广州，现面向社会公开招聘人事处处长，诚邀有志于民办高等教育事业的管理英才加盟！二、岗位名称人事处处长（1名）三、岗位...",
       "match_score": 50,
       "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
+      "title": "浙江商业职业技术学院招聘辅导员4人",
+      "category": "fudaoyuan",
+      "region": "浙江-杭州",
+      "publish_date": "2026-09-22",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1524080.html",
+      "content_summary": "杭州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
       "is_target_city": false
     },
     {
@@ -565,6 +630,45 @@
       "is_target_city": false
     },
     {
+      "title": "上海对外经贸大学招聘辅导员7人",
+      "category": "fudaoyuan",
+      "region": "上海-上海",
+      "publish_date": "2026-06-18",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1685116.html",
+      "content_summary": "上海辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "山东英才学院招聘辅导员人",
+      "category": "fudaoyuan",
+      "region": "山东-济南",
+      "publish_date": "2026-06-17",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1682783.html",
+      "content_summary": "济南辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "南京林业大学招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "江苏-南京",
+      "publish_date": "2026-06-13",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1117407.html",
+      "content_summary": "南京辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
       "title": "首钢工学院招聘辅导员1人",
       "category": "fudaoyuan",
       "region": "北京-北京",
@@ -578,6 +682,97 @@
       "is_target_city": false
     },
     {
+      "title": "山东体育学院招聘辅导员4人",
+      "category": "fudaoyuan",
+      "region": "山东-济南",
+      "publish_date": "2026-06-04",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1662361.html",
+      "content_summary": "济南辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "西京学院招聘辅导员人",
+      "category": "fudaoyuan",
+      "region": "陕西-西安",
+      "publish_date": "2026-05-28",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1654586.html",
+      "content_summary": "西安辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "广东轻工职业技术大学招聘辅导员5人",
+      "category": "fudaoyuan",
+      "region": "广东-广州",
+      "publish_date": "2026-05-16",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1634796.html",
+      "content_summary": "广州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "西安石油大学招聘辅导员6人",
+      "category": "fudaoyuan",
+      "region": "陕西-西安",
+      "publish_date": "2026-05-14",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1631737.html",
+      "content_summary": "西安辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "山东女子学院招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "山东-济南",
+      "publish_date": "2026-05-13",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1629322.html",
+      "content_summary": "济南辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "杭州电子科技大学招聘辅导员3人",
+      "category": "fudaoyuan",
+      "region": "浙江-杭州",
+      "publish_date": "2026-04-30",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1613301.html",
+      "content_summary": "杭州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "长沙轨道交通职业学院招聘辅导员5人",
+      "category": "fudaoyuan",
+      "region": "湖南-长沙",
+      "publish_date": "2026-04-21",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1593883.html",
+      "content_summary": "长沙辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
       "title": "中国音乐学院招聘辅导员2人",
       "category": "fudaoyuan",
       "region": "北京-北京",
@@ -586,6 +781,19 @@
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/job/detail/1593298.html",
       "content_summary": "北京辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "浙江传媒学院招聘辅导员2人",
+      "category": "fudaoyuan",
+      "region": "浙江-杭州",
+      "publish_date": "2026-04-16",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1585404.html",
+      "content_summary": "杭州辅导员招聘",
       "match_score": 70,
       "match_reason": "辅导员",
       "is_target_city": false
@@ -612,6 +820,45 @@
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/job/detail/1556688.html",
       "content_summary": "北京辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "陕西交通职业技术学院招聘辅导员10人",
+      "category": "fudaoyuan",
+      "region": "陕西-西安",
+      "publish_date": "2026-03-21",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1537079.html",
+      "content_summary": "西安辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "西北工业大学招聘辅导员12人",
+      "category": "fudaoyuan",
+      "region": "陕西-西安",
+      "publish_date": "2026-03-10",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1510161.html",
+      "content_summary": "西安辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "湖南商务职业技术学院招聘辅导员2人",
+      "category": "fudaoyuan",
+      "region": "湖南-长沙",
+      "publish_date": "2026-02-11",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1462647.html",
+      "content_summary": "长沙辅导员招聘",
       "match_score": 70,
       "match_reason": "辅导员",
       "is_target_city": false
@@ -666,6 +913,19 @@
       "content_summary": "",
       "match_score": 90,
       "match_reason": "目标城市：沈阳",
+      "is_target_city": false
+    },
+    {
+      "title": "广东省2027年度选调优秀大学毕业生公告（华中科技大学）",
+      "category": "xuandiao",
+      "region": "广东",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/jcfw/2472066.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 75,
+      "match_reason": "应届可报；选调生",
       "is_target_city": false
     },
     {
@@ -806,19 +1066,6 @@
       "deadline": null,
       "source": "hust",
       "url": "https://job.hust.edu.cn/jcfw/2459800.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 75,
-      "match_reason": "应届可报；选调生",
-      "is_target_city": false
-    },
-    {
-      "title": "吉林省面向华中科技大学定向招录2027届选调生公告",
-      "category": "xuandiao",
-      "region": "吉林",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/jcfw/2456351.htm",
       "content_summary": "华中科技大学就业网",
       "match_score": 75,
       "match_reason": "应届可报；选调生",
@@ -1202,6 +1449,19 @@
       "is_target_city": false
     },
     {
+      "title": "杭州地铁运营有限公司2027届校园招聘公告",
+      "category": "other",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2472061.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
       "title": "紫金矿业 2027 届全球校园招聘简章",
       "category": "other",
       "region": "全国",
@@ -1287,19 +1547,6 @@
       "deadline": null,
       "source": "hust",
       "url": "https://job.hust.edu.cn/zpinfo1/2471410.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "中国银联2027年度校园招聘简章",
-      "category": "other",
-      "region": "全国",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2471403.htm",
       "content_summary": "华中科技大学就业网",
       "match_score": 55,
       "match_reason": "应届可报",

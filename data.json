@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T12:06:08.636967+08:00",
-  "count": 116,
+  "generated_at": "2026-12-06T11:43:09.656583+08:00",
+  "count": 115,
   "user_profile": {
     "graduation_year": "2027",
     "school": "华中科技大学",
@@ -82,19 +82,6 @@
       "match_score": 90,
       "match_reason": "目标城市：天津",
       "is_target_city": true
-    },
-    {
-      "title": "武汉设计工程学院2026年辅导员招聘公告",
-      "category": "fudaoyuan",
-      "region": "湖北",
-      "publish_date": "2026-12-04",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/420855.html",
-      "content_summary": "因工作需要，我校决定面向社会公开招聘辅导员。现将有关事项公告如下：一、岗位及相关要求岗位专业学历要求其他要求辅导员不限硕士研究生1.中共党员或中共预备党员（必须...",
-      "match_score": 135,
-      "match_reason": "硕士可报；党员优先；目标城市：武汉；辅导员",
-      "is_target_city": false
     },
     {
       "title": "青岛市城阳区教育和体育局2026年12月招聘100名27届国家公费师范毕业生公告",
@@ -747,19 +734,6 @@
       "is_target_city": false
     },
     {
-      "title": "青海省2027年度选调应届优秀大学毕业生公告（华中科技大学）",
-      "category": "xuandiao",
-      "region": "青海",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/jcfw/2464475.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 75,
-      "match_reason": "应届可报；选调生",
-      "is_target_city": false
-    },
-    {
       "title": "招286人！2027年海南省选调应届优秀大学毕业生公告发布",
       "category": "xuandiao",
       "region": "海南",
@@ -1329,6 +1303,19 @@
       "content_summary": "",
       "match_score": 70,
       "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "2027年度广西壮族自治区公安机关人民警察特殊职位招录考试公告",
+      "category": "other",
+      "region": "广西",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/jcfw/2473328.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 55,
+      "match_reason": "应届可报",
       "is_target_city": false
     },
     {

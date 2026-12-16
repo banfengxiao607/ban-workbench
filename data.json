@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T00:26:02.981314+08:00",
-  "count": 113,
+  "generated_at": "2026-12-16T18:08:08.778480+08:00",
+  "count": 111,
   "user_profile": {
     "graduation_year": "2027",
     "school": "华中科技大学",
@@ -71,6 +71,97 @@
       "is_target_city": true
     },
     {
+      "title": "郑州轨道工程职业学院2027年寒假公开招聘辅导员与行政人员公告",
+      "category": "fudaoyuan",
+      "region": "河南",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-20",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453671.html",
+      "content_summary": "一、学校简介郑州轨道工程职业学院是经河南省人民政府批准、教育部备案，以轨道交通为专业特色的一所全日制高等职业学校。建校以来，学校秉承“求真、创新、笃学、明志”的...",
+      "match_score": 75,
+      "match_reason": "应届可报；辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "贺州职业技术学院2027年赴高校公开招聘专任教师、辅导员及教辅人员简章",
+      "category": "fudaoyuan",
+      "region": "广西",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-25",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453368.html",
+      "content_summary": "为贯彻落实《中共广西壮族自治区委员会 广西壮族自治区人民政府关于全面深化新时代教师队伍建设改革的实施意见》、《自治区教育厅 自治区党委编办 自治区人力资源和社会...",
+      "match_score": 75,
+      "match_reason": "应届可报；辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "浙江省兰溪市教育系统2027年公开招聘24名教师公告（第一批）",
+      "category": "teacher",
+      "region": "浙江",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-23",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453610.html",
+      "content_summary": "为进一步优化教师队伍结构，满足我市教师队伍建设和教育事业发展需要，根据我市中小学师资需求和编制情况，决定面向2027年普通高等学校应届毕业生招聘事业编制教师24...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "福建省南平市属学校2027年第十届“人才·南平校园行”招聘8名紧缺急需专业人才公告",
+      "category": "other",
+      "region": "福建",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-26",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453484.html",
+      "content_summary": "一、招聘岗位计划招聘编制内教师7名、教练员1名，具体招聘岗位及人数详见《2027年南平市属学校第十届“人才·南平校园行”紧缺急需专业人才招聘岗位简章》（附件1）...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "海南省三亚市直属学校2026年赴高校面向27届应届毕业生公开招聘37名教师公告（第1号）",
+      "category": "teacher",
+      "region": "海南",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-24",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453473.html",
+      "content_summary": "为全面贯彻落实党的二十大及《中共中央、国务院关于全面深化新时代教师队伍建设改革的意见》精神，根据《海南省事业单位公开招聘工作人员实施办法》（琼人社规[2025]...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "湖北省罗田县教育系统2026年面向普通高校公开招聘49名教师公告",
+      "category": "teacher",
+      "region": "湖北",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-30",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453549.html",
+      "content_summary": "为深入贯彻落实教育强市建设和县中振兴有关工作要求，进一步优化我县高中（中职）教师队伍结构，提升学科建设水平和核心竞争力，根据《事业单位公开招聘人员暂行规定》（人...",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
+      "title": "深圳市南山外国语学校（集团）大冲学校2026年12月招聘2名教师公告",
+      "category": "teacher",
+      "region": "广东",
+      "publish_date": "2026-12-16",
+      "deadline": "2026-12-31",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453522.html",
+      "content_summary": "一、大冲学校简介大冲小学始建于1950年，2015年并入南外集团，更名为“南山外国语学校（集团）大冲学校，至今已走过了75年的教育历程。现在学校有69个教学班，...",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
       "title": "哈尔滨华德学院2027年招聘基建后勤处处长",
       "category": "teacher",
       "region": "黑龙江",
@@ -110,19 +201,6 @@
       "is_target_city": false
     },
     {
-      "title": "湖北省武穴市2027年面向公费师范生公开招聘3名教师公告",
-      "category": "teacher",
-      "region": "湖北",
-      "publish_date": "2026-12-15",
-      "deadline": "2026-12-17",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/453296.html",
-      "content_summary": "为加强我市师资队伍建设，落实好公费师范生就业工作，根据事业单位公开招聘有关政策法规、《省教育厅办公室 省人社厅办公室关于做好2027年公费师范生、“优师计划”“...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
       "title": "衡阳理工职业学院2026年招生就业与校企合作处管理岗招聘公告",
       "category": "teacher",
       "region": "湖南",
@@ -133,19 +211,6 @@
       "content_summary": "衡阳理工职业学院坐落于我国历史文化名城、优秀旅游圣地、蔡伦故里湖南省衡阳市。学院是经湖南省人民政府批准、国家教育部备案的一所全日制普通高等院校。学院规划用地14...",
       "match_score": 50,
       "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
-      "title": "华中农业大学2027年招聘26名事业编制辅导员公告",
-      "category": "fudaoyuan",
-      "region": "湖北",
-      "publish_date": "2026-12-14",
-      "deadline": "2026-12-28",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452767.html",
-      "content_summary": "华中农业大学是教育部直属、国家“双一流”建设高校。根据学校事业发展和工作需要，现公开招聘一批辅导员。具体事项公告如下。一、招聘岗位招聘事业编制辅导员26名。具体...",
-      "match_score": 75,
-      "match_reason": "应届可报；辅导员",
       "is_target_city": false
     },
     {
@@ -201,19 +266,6 @@
       "is_target_city": false
     },
     {
-      "title": "广西壮族自治区玉林市教育系统2026年12月赴高校（玉林专场）公开招聘教师公告",
-      "category": "teacher",
-      "region": "广西",
-      "publish_date": "2026-12-14",
-      "deadline": "2026-12-28",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452999.html",
-      "content_summary": "为及时补充教师，优化教师队伍结构，根据《中共中央组织部 人力资源社会保障部关于进一步做好事业单位公开招聘工作的通知》（人社部发〔2024〕57号）、《中共广西壮...",
-      "match_score": 50,
-      "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
       "title": "2027年陕西省选调生招录公告",
       "category": "xuandiao",
       "region": "陕西",
@@ -224,84 +276,6 @@
       "content_summary": "",
       "match_score": 75,
       "match_reason": "应届可报；选调生",
-      "is_target_city": false
-    },
-    {
-      "title": "福建省莆田市市直学校2027年公开招聘34名新任教师方案",
-      "category": "teacher",
-      "region": "福建",
-      "publish_date": "2026-12-11",
-      "deadline": "2026-12-31",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452604.html",
-      "content_summary": "为提高教师队伍整体素质，推进莆田教育绿色高质量发展，积极吸引优秀高校毕业生到我市市直学校就业，结合学校教育教学需要，拟公开招聘34位新任教师。具体方案如下：一、...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "浙江省平阳县公办学校2027年面向社会公开招聘优秀教育人才公告（第一批次）",
-      "category": "other",
-      "region": "浙江",
-      "publish_date": "2026-12-11",
-      "deadline": "2026-12-21",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452600.html",
-      "content_summary": "为深入实施人才强县、人才强教战略，不断夯实平阳教师队伍根基，擦亮“优学平阳”品牌，推动我县教育高质量发展。经研究，决定面向社会公开招聘财政全额补助事业编制教师4...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "浙江省龙港市公办学校2027年面向社会公开招聘30名优秀教育人才公告",
-      "category": "other",
-      "region": "浙江",
-      "publish_date": "2026-12-11",
-      "deadline": "2026-12-20",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452546.html",
-      "content_summary": "为进一步加强教师队伍建设，优化师资队伍结构，结合龙港教育发展需要，经研究，决定面向社会公开招聘事业编制教师30名，现将有关事项公告如下：一、招聘岗位详见《202...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "浙江省永康市教育系统2027年公开招聘事业编制教师公告（第一批）",
-      "category": "teacher",
-      "region": "浙江",
-      "publish_date": "2026-12-10",
-      "deadline": "2026-12-18",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452348.html",
-      "content_summary": "为深入实施人才强市战略，加强新时代高素质专业化教师队伍建设，根据《事业单位人事管理条例》《事业单位公开招聘人员暂行规定》和浙江省有关规定，永康市教育局、永康市人...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "深圳市福田区公办学校2026年12月面向27届应届毕业生公开招聘190名教师公告",
-      "category": "teacher",
-      "region": "广东",
-      "publish_date": "2026-12-10",
-      "deadline": "2026-12-21",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452127.html",
-      "content_summary": "为加强教师队伍建设，根据《中共中央组织部 人力资源社会保障部关于进一步做好事业单位公开招聘工作的通知》（人社部发〔2024〕57号）和《广东省事业单位公开招聘人...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "东莞市教育局2026年12月公开招聘事业编制教师公告",
-      "category": "teacher",
-      "region": "广东",
-      "publish_date": "2026-12-10",
-      "deadline": "2026-12-21",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/452341.html",
-      "content_summary": "为深入贯彻落实广东省高质量发展大会精神和“百万英才汇南粤”行动计划，适应东莞市教育事业发展需要，建设高素质的教育人才队伍，根据《广东省事业单位公开招聘人员办法》...",
-      "match_score": 50,
-      "match_reason": "基础匹配",
       "is_target_city": false
     },
     {
@@ -591,6 +565,19 @@
       "is_target_city": false
     },
     {
+      "title": "罗田县卫健系统事业单位赴高校公开招聘工作人员公告",
+      "category": "xuandiao",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/jcfw/2474978.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 100,
+      "match_reason": "医学/护理相关；选调生",
+      "is_target_city": false
+    },
+    {
       "title": "青岛市2027年“青选计划”公告 （华中科技大学）",
       "category": "other",
       "region": "全国",
@@ -604,16 +591,16 @@
       "is_target_city": false
     },
     {
-      "title": "长春电子科技学院2026年公开招聘教师简章",
-      "category": "teacher",
+      "title": "罗田县卫健系统事业单位赴高校公开招聘工作人员公告",
+      "category": "other",
       "region": "全国",
       "publish_date": null,
       "deadline": null,
       "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2474951.htm",
+      "url": "https://job.hust.edu.cn/jcfw/2474978.htm",
       "content_summary": "华中科技大学就业网",
-      "match_score": 90,
-      "match_reason": "目标城市：长春",
+      "match_score": 80,
+      "match_reason": "医学/护理相关",
       "is_target_city": false
     },
     {
@@ -754,19 +741,6 @@
       "deadline": null,
       "source": "hust",
       "url": "https://job.hust.edu.cn/jcfw/2468374.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 75,
-      "match_reason": "应届可报；选调生",
-      "is_target_city": false
-    },
-    {
-      "title": "新疆维吾尔自治区和新疆生产建设兵团2027年度选调大学毕业生公告",
-      "category": "xuandiao",
-      "region": "新疆",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/jcfw/2466276.htm",
       "content_summary": "华中科技大学就业网",
       "match_score": 75,
       "match_reason": "应届可报；选调生",
@@ -1046,6 +1020,19 @@
       "is_target_city": false
     },
     {
+      "title": "南华大学第二批专任教师公开招聘公告",
+      "category": "fudaoyuan",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "shuobojob",
+      "url": "http://www.shuobojob.com/gaoxiaozhaopin/hunan/11976.html",
+      "content_summary": "",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
       "title": "中南大学资源与安全工程学院2026年诚聘海内外英才",
       "category": "fudaoyuan",
       "region": "全国",
@@ -1228,32 +1215,6 @@
       "is_target_city": false
     },
     {
-      "title": "湘潭大学2026年第三次公开招聘工作人员公告",
-      "category": "fudaoyuan",
-      "region": "湖南",
-      "publish_date": null,
-      "deadline": null,
-      "source": "shuobojob",
-      "url": "http://www.shuobojob.com/gaoxiaozhaopin/hunan/9281.html",
-      "content_summary": "",
-      "match_score": 70,
-      "match_reason": "辅导员",
-      "is_target_city": false
-    },
-    {
-      "title": "湖南理工大学2026年第三次公开招聘工作人员公告",
-      "category": "fudaoyuan",
-      "region": "湖南",
-      "publish_date": null,
-      "deadline": null,
-      "source": "shuobojob",
-      "url": "http://www.shuobojob.com/gaoxiaozhaopin/hunan/9280.html",
-      "content_summary": "",
-      "match_score": 70,
-      "match_reason": "辅导员",
-      "is_target_city": false
-    },
-    {
       "title": "西安交通大学2026年公开招聘专职心理教师公告",
       "category": "fudaoyuan",
       "region": "全国",
@@ -1332,6 +1293,19 @@
       "is_target_city": false
     },
     {
+      "title": "西安交通大学人文社会科学学院2026年招聘副教授公告",
+      "category": "fudaoyuan",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "shuobojob",
+      "url": "http://www.shuobojob.com/gaoxiaozhaopin/shanxi/10864.html",
+      "content_summary": "",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
       "title": "2027年度广西壮族自治区公安机关人民警察特殊职位招录考试公告",
       "category": "other",
       "region": "广西",
@@ -1345,6 +1319,32 @@
       "is_target_city": false
     },
     {
+      "title": "广发证券IT 2027届校园招聘",
+      "category": "other",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2411641.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "森麒麟2027届“麒麟计划”校园招聘—研发、海外销售、生产",
+      "category": "other",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2474959.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
       "title": "网联清算有限公司 2027 年度校园招聘 正式启动",
       "category": "other",
       "region": "全国",
@@ -1352,32 +1352,6 @@
       "deadline": null,
       "source": "hust",
       "url": "https://job.hust.edu.cn/zpinfo1/2474961.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "葛店经开区2027年面向华中科技大学招聘区属国企管培生公告",
-      "category": "other",
-      "region": "全国",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2474948.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
-      "title": "中国汽车工业工程有限公司2027届校园招聘",
-      "category": "other",
-      "region": "全国",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2449875.htm",
       "content_summary": "华中科技大学就业网",
       "match_score": 55,
       "match_reason": "应届可报",
@@ -1410,6 +1384,32 @@
       "is_target_city": false
     },
     {
+      "title": "电商独角兽-掌上先机/慧策-校园招聘",
+      "category": "other",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2474972.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
+      "title": "巴奴毛肚火锅财务管培生",
+      "category": "other",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2474967.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
       "title": "合肥新东方学校 教师招聘",
       "category": "teacher",
       "region": "全国",
@@ -1417,32 +1417,6 @@
       "deadline": null,
       "source": "hust",
       "url": "https://job.hust.edu.cn/zpinfo1/2474963.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 50,
-      "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
-      "title": "电商独角兽-掌上先机/慧策-校园招聘",
-      "category": "other",
-      "region": "全国",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2474956.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 50,
-      "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
-      "title": "少年梦想 生生不息 中国电科十二所 2026年校园招聘正式启",
-      "category": "other",
-      "region": "全国",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2474950.htm",
       "content_summary": "华中科技大学就业网",
       "match_score": 50,
       "match_reason": "基础匹配",

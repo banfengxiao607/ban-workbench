@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:08:08.778480+08:00",
-  "count": 111,
+  "generated_at": "2026-12-17T11:10:34.553977+08:00",
+  "count": 113,
   "user_profile": {
     "graduation_year": "2027",
     "school": "华中科技大学",
@@ -211,19 +211,6 @@
       "content_summary": "衡阳理工职业学院坐落于我国历史文化名城、优秀旅游圣地、蔡伦故里湖南省衡阳市。学院是经湖南省人民政府批准、国家教育部备案的一所全日制普通高等院校。学院规划用地14...",
       "match_score": 50,
       "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
-      "title": "广东培正学院宣传部副部长2026年招聘简章",
-      "category": "teacher",
-      "region": "广东",
-      "publish_date": "2026-12-14",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/417064.html",
-      "content_summary": "一、招聘岗位：宣传部副部长（党政办公室—党群工作部）二、招聘人数：1人三、招聘基本要求：1.中共党员，政治立场坚定，具备较高党性修养与政治理论水平，严格遵守政治...",
-      "match_score": 60,
-      "match_reason": "党员优先",
       "is_target_city": false
     },
     {
@@ -1384,13 +1371,39 @@
       "is_target_city": false
     },
     {
+      "title": "厦门工学院2026年秋季教师招聘启事",
+      "category": "teacher",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2474984.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
+      "title": "2026年广州市荔湾区教育局公开招聘第二批事业编制教师",
+      "category": "teacher",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2474982.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
       "title": "电商独角兽-掌上先机/慧策-校园招聘",
       "category": "other",
       "region": "全国",
       "publish_date": null,
       "deadline": null,
       "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo1/2474972.htm",
+      "url": "https://job.hust.edu.cn/zpinfo1/2474981.htm",
       "content_summary": "华中科技大学就业网",
       "match_score": 50,
       "match_reason": "基础匹配",
@@ -1456,6 +1469,19 @@
       "deadline": null,
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/announcement/detail/415350.html",
+      "content_summary": "",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
+      "title": "百万英才汇南粤，新安职院筑未来——广东新安职业技术学院2026年人才招募公告",
+      "category": "teacher",
+      "region": "广东",
+      "publish_date": null,
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/357898.html",
       "content_summary": "",
       "match_score": 50,
       "match_reason": "基础匹配",

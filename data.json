@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:55:29.327798+08:00",
+  "generated_at": "2026-12-26T10:47:25.124943+08:00",
   "count": 140,
   "user_profile": {
     "graduation_year": "2027",
@@ -32,19 +32,6 @@
       "is_target_city": true
     },
     {
-      "title": "武汉理工大学招聘辅导员人",
-      "category": "fudaoyuan",
-      "region": "湖北-武汉",
-      "publish_date": "2026-01-27",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/job/detail/1995643.html",
-      "content_summary": "武汉辅导员招聘",
-      "match_score": 110,
-      "match_reason": "目标城市：武汉；辅导员",
-      "is_target_city": true
-    },
-    {
       "title": "贵州省2023年定向部分“双一流”建设高校选调优秀毕业生公告（天津大学）",
       "category": "xuandiao",
       "region": "天津",
@@ -56,6 +43,110 @@
       "match_score": 110,
       "match_reason": "目标城市：天津；选调生",
       "is_target_city": true
+    },
+    {
+      "title": "武汉学院2027年公开招聘辅导员公告",
+      "category": "fudaoyuan",
+      "region": "湖北",
+      "publish_date": "2026-12-25",
+      "deadline": "2027-01-15",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455663.html",
+      "content_summary": "根据工作需要，面向校内外公开招聘辅导员2名。一、 任职条件（一）中共党员。政治立场坚定，拥护党和国家方针政策，未受过任何纪律处分。（二）硕士研究生及以上学历，年...",
+      "match_score": 140,
+      "match_reason": "硕士可报；党员优先；应届可报；目标城市：武汉；辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "上海视觉艺术学院2027年专职辅导员招聘公告",
+      "category": "fudaoyuan",
+      "region": "上海",
+      "publish_date": "2026-12-25",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455667.html",
+      "content_summary": "上海视觉艺术学院创办于2005年4月，前身为复旦大学上海视觉艺术学院，2013年4月转设为独立设置民办普通本科高校，更为现名，举办者为上海市教委财务与资产管理事...",
+      "match_score": 75,
+      "match_reason": "应届可报；辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "广州工商学院继续教育学院一部2027年招聘来华留学生辅导员启事",
+      "category": "fudaoyuan",
+      "region": "广东",
+      "publish_date": "2026-12-25",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455668.html",
+      "content_summary": "岗位名称：来华留学生辅导员一、工作职责1.中国法律法规、学校校纪校规引领；2.学风建设；3.学生日常事务管理；4.心理健康教育与咨询工作；5.网络思想政治教育；...",
+      "match_score": 75,
+      "match_reason": "应届可报；辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "湖北恩施学院2026年秋季辅导员、行政岗等岗位招聘公告",
+      "category": "fudaoyuan",
+      "region": "湖北",
+      "publish_date": "2026-12-25",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455912.html",
+      "content_summary": "一、学校简介湖北恩施学院（原湖北民族大学科技学院）坐落于世界硒都、人间仙境、天然氧吧、美丽如画的湖北恩施，是教育部批准设立的全日制普通本科高校。学校于2003年...",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "贵州省黔东南州教育系统2027年度招聘公费师范毕业生和“优师计划”毕业生简章",
+      "category": "other",
+      "region": "贵州",
+      "publish_date": "2026-12-25",
+      "deadline": "2027-01-04",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455886.html",
+      "content_summary": "为贯彻落实《国务院办公厅关于转发教育部等部门 的通知》（国办发〔2024〕27号）、《省教育厅等九部门关于印发 的通知》（黔教发〔2023〕34号）等要求，深入...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "深圳市龙岗区教育局2026年下半年面向27届应届毕业生公开招聘教师公告（深圳定点）",
+      "category": "teacher",
+      "region": "广东",
+      "publish_date": "2026-12-25",
+      "deadline": "2027-01-06",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455778.html",
+      "content_summary": "为贯彻落实省委省政府“百万英才汇南粤”行动计划决策部署，促进高校毕业生等青年就业，根据《中共中央组织部 人力资源社会保障部关于进一步做好事业单位公开招聘工作的通...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "山东省惠民县教体系统2027年公开招聘应届优秀毕业生公告",
+      "category": "other",
+      "region": "山东",
+      "publish_date": "2026-12-25",
+      "deadline": "2026-12-31",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455906.html",
+      "content_summary": "为进一步加强全县教师队伍建设，根据事业单位公开招聘有关规定，结合惠民县教体系统学校岗位空缺情况和工作需要，现将2027年惠民县教体系统公开招聘应届优秀毕业生有关...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
+      "title": "山东省博兴县教育系统2027年公开招聘应届优秀毕业生公告",
+      "category": "other",
+      "region": "山东",
+      "publish_date": "2026-12-25",
+      "deadline": "2026-12-31",
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/455815.html",
+      "content_summary": "为进一步加强全县教师队伍建设，根据事业单位公开招聘有关规定，结合博兴县教育系统学校教师岗位空缺情况和工作需要，现将2027年博兴县教育系统公开招聘应届优秀毕业生...",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
     },
     {
       "title": "武昌职业学院2026年诚聘优秀教职工",
@@ -110,19 +201,6 @@
       "is_target_city": false
     },
     {
-      "title": "烟台市莱山区教育和体育局直属学校2027年赴高校公开招聘教师公告",
-      "category": "teacher",
-      "region": "山东",
-      "publish_date": "2026-12-24",
-      "deadline": "2026-12-30",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/455393.html",
-      "content_summary": "为进一步加强烟台市莱山区教师队伍建设，根据事业单位公开招聘有关规定，结合烟台市莱山区教育和体育局直属学校岗位空缺情况和工作需要，现将2027年烟台市莱山区教育和...",
-      "match_score": 95,
-      "match_reason": "应届可报；目标城市：烟台",
-      "is_target_city": false
-    },
-    {
       "title": "青岛市教育局直属学校2026年公开招聘49名教师公告（第二批）",
       "category": "teacher",
       "region": "山东",
@@ -133,19 +211,6 @@
       "content_summary": "根据《事业单位人事管理条例》（国务院令第652号）、《事业单位公开招聘人员暂行规定》（人事部令第6号）等文件要求以及省、市有关规定，结合青岛市教育局直属学校岗位...",
       "match_score": 90,
       "match_reason": "目标城市：青岛",
-      "is_target_city": false
-    },
-    {
-      "title": "徐州医科大学2027年公开招聘专职辅导员公告",
-      "category": "fudaoyuan",
-      "region": "江苏",
-      "publish_date": "2026-12-24",
-      "deadline": "2026-12-29",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/455355.html",
-      "content_summary": "徐州医科大学是省教育厅主管的全额拨款事业单位，位于江苏省徐州市云龙区铜山路209号。为更好地选拔优秀适岗人才，充实人才队伍，优化师资结构，徐州医科大学现面向社会...",
-      "match_score": 75,
-      "match_reason": "应届可报；辅导员",
       "is_target_city": false
     },
     {
@@ -214,19 +279,6 @@
       "is_target_city": false
     },
     {
-      "title": "上海市崇明区教育系统2027年计划公开招聘教师",
-      "category": "teacher",
-      "region": "上海",
-      "publish_date": "2026-12-24",
-      "deadline": "2026-12-30",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/455385.html",
-      "content_summary": "经批准，2027年崇明区教育系统计划公开招聘教师139名，有关事项公告如下：一、招聘对象1.应届高校毕业生。2.社会人员。二、基本条件1.职业道德要求：遵纪守法...",
-      "match_score": 55,
-      "match_reason": "应届可报",
-      "is_target_city": false
-    },
-    {
       "title": "珠海市教育局直属学校2026年12月面向社会公开招聘185名事业编制教师公告",
       "category": "teacher",
       "region": "广东",
@@ -250,58 +302,6 @@
       "content_summary": "韩城市桢州教育位于陕西省渭南地区韩城市市区，于2017年9月正式开园，现有高中、初中、小学和幼儿园四个学段，其中小学和初中系公办学校，共有学生1万多人，由于办学...",
       "match_score": 50,
       "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
-      "title": "南昌航空大学科技学院2026年末招聘2名专职辅导员公告",
-      "category": "fudaoyuan",
-      "region": "江西",
-      "publish_date": "2026-12-23",
-      "deadline": "2027-01-04",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/455202.html",
-      "content_summary": "一、学校简介南昌航空大学科技学院是一所以工科为主，工、管、文、经、艺、教育等多学科协调发展的应用型本科院校。学院2001年7月经江西省教育厅、江西省计划发展委员...",
-      "match_score": 70,
-      "match_reason": "辅导员",
-      "is_target_city": false
-    },
-    {
-      "title": "重庆对外经贸学院2026年招聘国际学院副院长公告",
-      "category": "teacher",
-      "region": "重庆",
-      "publish_date": "2026-12-23",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/420802.html",
-      "content_summary": "重庆对外经贸学院（原重庆师范大学涉外商贸学院）是2001年经教育部批准设立的全日制普通本科高校。学校坐落于富有三千年巴渝文化底蕴的历史名城——重庆，在合川区和铜...",
-      "match_score": 50,
-      "match_reason": "基础匹配",
-      "is_target_city": false
-    },
-    {
-      "title": "青岛黄海学院国际教育学院2026年辅导员招聘公告",
-      "category": "fudaoyuan",
-      "region": "山东",
-      "publish_date": "2026-12-22",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/427282.html",
-      "content_summary": "青岛黄海学院是经教育部批准、具有学士学位授予资格的普通本科高校。历经30年办学历程，学校培养适应区域经济社会发展需要、理论基础实、专业能力强，具有社会责任感、国...",
-      "match_score": 110,
-      "match_reason": "目标城市：青岛；辅导员",
-      "is_target_city": false
-    },
-    {
-      "title": "华南理工大学2026年公开招聘30名事业编制专职辅导员公告",
-      "category": "fudaoyuan",
-      "region": "广东",
-      "publish_date": "2026-12-22",
-      "deadline": "2026-12-29",
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/454841.html",
-      "content_summary": "华南理工大学地处广州，是直属教育部的全国重点大学，校园分为五山校区、大学城校区和广州国际校区。学校办学源远流长，最早可溯源至1918年成立的广东省立第一甲种工业...",
-      "match_score": 70,
-      "match_reason": "辅导员",
       "is_target_city": false
     },
     {
@@ -339,6 +339,19 @@
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/job/detail/1329536.html",
       "content_summary": "杭州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "上海浦东职业技术学院招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "上海-上海",
+      "publish_date": "2026-10-18",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/2363251.html",
+      "content_summary": "上海辅导员招聘",
       "match_score": 70,
       "match_reason": "辅导员",
       "is_target_city": false
@@ -604,19 +617,6 @@
       "is_target_city": false
     },
     {
-      "title": "上海对外经贸大学招聘辅导员7人",
-      "category": "fudaoyuan",
-      "region": "上海-上海",
-      "publish_date": "2026-06-18",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/job/detail/1685116.html",
-      "content_summary": "上海辅导员招聘",
-      "match_score": 70,
-      "match_reason": "辅导员",
-      "is_target_city": false
-    },
-    {
       "title": "山东英才学院招聘辅导员人",
       "category": "fudaoyuan",
       "region": "山东-济南",
@@ -716,19 +716,6 @@
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/job/detail/1642794.html",
       "content_summary": "成都辅导员招聘",
-      "match_score": 70,
-      "match_reason": "辅导员",
-      "is_target_city": false
-    },
-    {
-      "title": "广东轻工职业技术大学招聘辅导员5人",
-      "category": "fudaoyuan",
-      "region": "广东-广州",
-      "publish_date": "2026-05-16",
-      "deadline": null,
-      "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/job/detail/1634796.html",
-      "content_summary": "广州辅导员招聘",
       "match_score": 70,
       "match_reason": "辅导员",
       "is_target_city": false
@@ -926,19 +913,6 @@
       "content_summary": "华中科技大学就业网",
       "match_score": 95,
       "match_reason": "应届可报；目标城市：青岛",
-      "is_target_city": false
-    },
-    {
-      "title": "【广州公立三甲】暨南大学附属广州红十字会医院2027年招聘",
-      "category": "other",
-      "region": "全国",
-      "publish_date": null,
-      "deadline": null,
-      "source": "hust",
-      "url": "https://job.hust.edu.cn/zpinfo2/2476537.htm",
-      "content_summary": "华中科技大学就业网",
-      "match_score": 85,
-      "match_reason": "医学/护理相关；应届可报",
       "is_target_city": false
     },
     {
@@ -1683,6 +1657,19 @@
       "is_target_city": false
     },
     {
+      "title": "山东融汇2027届校园招聘公告",
+      "category": "other",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "hust",
+      "url": "https://job.hust.edu.cn/zpinfo1/2476555.htm",
+      "content_summary": "华中科技大学就业网",
+      "match_score": 55,
+      "match_reason": "应届可报",
+      "is_target_city": false
+    },
+    {
       "title": "新东方教育科技集团 2027 届秋季研后补录校园招聘",
       "category": "other",
       "region": "全国",
@@ -1820,6 +1807,19 @@
       "deadline": null,
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/announcement/detail/415350.html",
+      "content_summary": "",
+      "match_score": 50,
+      "match_reason": "基础匹配",
+      "is_target_city": false
+    },
+    {
+      "title": "广州东华职业学院2026年人才招聘公告",
+      "category": "teacher",
+      "region": "全国",
+      "publish_date": null,
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/330796.html",
       "content_summary": "",
       "match_score": 50,
       "match_reason": "基础匹配",

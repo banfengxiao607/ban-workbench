@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T10:47:25.124943+08:00",
-  "count": 140,
+  "generated_at": "2026-12-27T10:18:07.093497+08:00",
+  "count": 143,
   "user_profile": {
     "graduation_year": "2027",
     "school": "华中科技大学",
@@ -630,13 +630,13 @@
       "is_target_city": false
     },
     {
-      "title": "中国传媒大学招聘辅导员1人",
+      "title": "首钢工学院招聘辅导员1人",
       "category": "fudaoyuan",
       "region": "北京-北京",
       "publish_date": "2026-06-10",
       "deadline": null,
       "source": "gaoxiaojob",
-      "url": "https://www.gaoxiaojob.com/job/detail/2212255.html",
+      "url": "https://www.gaoxiaojob.com/job/detail/1671714.html",
       "content_summary": "北京辅导员招聘",
       "match_score": 70,
       "match_reason": "辅导员",
@@ -799,6 +799,19 @@
       "is_target_city": false
     },
     {
+      "title": "中国音乐学院招聘辅导员2人",
+      "category": "fudaoyuan",
+      "region": "北京-北京",
+      "publish_date": "2026-04-21",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1593298.html",
+      "content_summary": "北京辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
       "title": "浙江传媒学院招聘辅导员2人",
       "category": "fudaoyuan",
       "region": "浙江-杭州",
@@ -807,6 +820,32 @@
       "source": "gaoxiaojob",
       "url": "https://www.gaoxiaojob.com/job/detail/1585404.html",
       "content_summary": "杭州辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "北京青年政治学院招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "北京-北京",
+      "publish_date": "2026-04-09",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1568795.html",
+      "content_summary": "北京辅导员招聘",
+      "match_score": 70,
+      "match_reason": "辅导员",
+      "is_target_city": false
+    },
+    {
+      "title": "中央民族大学招聘辅导员1人",
+      "category": "fudaoyuan",
+      "region": "北京-北京",
+      "publish_date": "2026-04-01",
+      "deadline": null,
+      "source": "gaoxiaojob",
+      "url": "https://www.gaoxiaojob.com/job/detail/1556688.html",
+      "content_summary": "北京辅导员招聘",
       "match_score": 70,
       "match_reason": "辅导员",
       "is_target_city": false
